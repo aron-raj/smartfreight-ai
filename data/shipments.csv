@@ -1,0 +1,9 @@
+shipment_id,origin,destination,weight_kg,required_delivery_days,default_carrier
+S001,Chennai,Bangalore,500,2,CarrierX
+S002,Chennai,Mumbai,800,3,CarrierY
+S003,Madurai,Chennai,200,1,CarrierX
+S004,Bangalore,Hyderabad,650,2,CarrierZ
+S005,Chennai,Bangalore,1200,4,CarrierY
+S006,Madurai,Mumbai,350,3,CarrierX
+S007,Chennai,Hyderabad,900,2,CarrierZ
+S008,Bangalore,Chennai,450,2,CarrierY
